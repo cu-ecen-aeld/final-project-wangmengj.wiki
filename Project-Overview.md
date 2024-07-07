@@ -6,9 +6,11 @@ It has been well known that a driver's ability to focus, particularly on followi
 
 This system will be based on Raspberry PI 5, a portable monitor. 
 
-# Open Source Projects Used
+# Projects Used
 
 Simple DirectMedia Layer, [a cross-platform development library](https://www.libsdl.org/). 
+[Gpsd](https://gpsd.gitlab.io/gpsd/). 
+[Azure Maps](https://www.microsoft.com/en-us/maps/azure). 
 
 # Previously Discussed Content
 
