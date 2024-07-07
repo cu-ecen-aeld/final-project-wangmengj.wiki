@@ -8,8 +8,10 @@ This system will be based on Raspberry PI 5, a portable monitor.
 
 # Projects Used
 
-Simple DirectMedia Layer, [a cross-platform development library](https://www.libsdl.org/). 
+Simple DirectMedia Layer, [a cross-platform development library](https://www.libsdl.org/).
+
 [Gpsd](https://gpsd.gitlab.io/gpsd/). 
+
 [Azure Maps](https://www.microsoft.com/en-us/maps/azure). 
 
 # Previously Discussed Content
