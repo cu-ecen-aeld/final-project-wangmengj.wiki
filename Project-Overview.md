@@ -8,7 +8,7 @@ This system will be based on Raspberry PI 5, a portable monitor.
 
 # Open Source Projects Used
 
-Simple DirectMedia Layer, a cross-platform development library. 
+Simple DirectMedia Layer, [a cross-platform development library](https://www.libsdl.org/). 
 
 # Previously Discussed Content
 
