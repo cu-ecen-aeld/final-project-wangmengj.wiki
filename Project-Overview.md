@@ -1,0 +1,31 @@
+# Overview
+
+It has been well known that a driver's ability to focus, particularly on following right speed limit, is not just crucial to the driver itself but also the safety of the people around the car. Although there are some training to improve one's attention span, it is still difficult or even impossible guarantee all the dirvers to be 100 percent focused when they are drivng on the road. Therefor it is necessary to design a driver' assitance that can constantly monitor the speed of the car and the speed limit of the road. 
+
+# Target Build System 
+
+This system will be based on Raspberry PI 5, a portable monitor. 
+
+# Open Source Projects Used
+
+Simple DirectMedia Layer, a cross-platform development library. 
+
+# Previously Discussed Content
+
+TBD
+
+# New Content
+
+TBD
+
+# Source Code Organization
+
+All source code will be hosted on [here](https://github.com/cu-ecen-aeld/final-project-wangmengj/)
+
+# Team project members:
+
+I (Mengjia Wang), will design, implement and test all the code and the platform. 
+
+# Schedule Page
+
+TBD 
