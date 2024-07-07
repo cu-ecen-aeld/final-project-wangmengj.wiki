@@ -1,6 +1,6 @@
 # Overview
 
-It has been well known that a driver's ability to focus, particularly on following right speed limit, is not just crucial to the driver itself but also the safety of the people around the car. Although there are some training to improve one's attention span, it is still difficult or even impossible guarantee all the dirvers to be 100 percent focused when they are drivng on the road. Therefor it is necessary to design a driver' assitance that can constantly monitor the speed of the car and the speed limit of the road. 
+It has been well known that a driver's ability to focus, particularly on following right speed limit, is not just crucial to the driver itself but also the safety of the people around the car. Although there are some training to improve one's attention span, it is still difficult or even impossible guarantee all the dirvers to be 100 percent focused when they are drivng on the road. Therefor it is necessary to design a driver' assitance device or program that can constantly monitor the speed of the car and remind the driver when it is over the speed limit. 
 
 # Target Build System 
 
