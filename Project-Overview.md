@@ -29,4 +29,4 @@ I (Mengjia Wang), will design, implement and test all the code and the platform.
 
 # Schedule Page
 
-TBD 
+[Project Schedule](https://github.com/users/wangmengj/projects/1/views/1?groupedBy%5BcolumnId%5D=119915953)
