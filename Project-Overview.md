@@ -11,13 +11,17 @@ This system will be based on Raspberry PI 5. And a portable monitor will be used
 Simple DirectMedia Layer, [a cross-platform development library](https://www.libsdl.org/).
 [Gpsd](https://gpsd.gitlab.io/gpsd/). 
 
+# Previously Assignment Content
+
+TBD, previous assignment content will not be used at the first stage.  
+
 # Previously Discussed Content
 
 TBD
 
 # New Content
 
-This system will use [Azure Maps](https://www.microsoft.com/en-us/maps/azure).
+This system will use [Azure Maps](https://www.microsoft.com/en-us/maps/azure) as well as DirectFB based SDL2 which were not included in the course. 
  
 # Source Code Organization
 
