@@ -23,6 +23,10 @@ This system will use [Azure Maps](https://www.microsoft.com/en-us/maps/azure).
 
 All source code will be hosted on [here](https://github.com/cu-ecen-aeld/final-project-wangmengj/)
 
+# Software diagram
+
+![Diagram](https://github.com/cu-ecen-aeld/final-project-wangmengj/blob/main/other/diagram.png)
+
 # Team project members:
 
 I (Mengjia Wang), will design, implement and test all the code and the platform. 
