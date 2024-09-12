@@ -4,7 +4,7 @@ It has been well known that a driver's ability to focus, particularly on followi
 
 # Target Build System 
 
-This system will be based on Raspberry PI 5. And a portable monitor will be used. 
+This system will be based on Raspberry PI 5. And a portable monitor will be used. Build System will be yocto. 
 
 # Projects Used
 
