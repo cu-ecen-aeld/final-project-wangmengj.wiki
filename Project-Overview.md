@@ -8,8 +8,8 @@ This system will be based on Raspberry PI 5. And a portable monitor will be used
 
 # Projects Used
 
-Simple DirectMedia Layer, [a cross-platform development library](https://www.libsdl.org/).
-[Gpsd](https://gpsd.gitlab.io/gpsd/). 
+Simple DirectMedia Layer: Link is : https://www.libsdl.org/
+Gpsd: Link is: https://gpsd.gitlab.io/gpsd/ 
 
 # Previously Assignment Content
 
